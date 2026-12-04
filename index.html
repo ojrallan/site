@@ -1,367 +1,127 @@
-<!doctype html>
+<!DOCTYPE html>
 
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>
-      XSaint Studios — Product Visualization &amp; Web Development in Uganda
-    </title>
-    <meta
-      content="Independent creative studio in Gulu, Uganda. 3D product renders, business websites, digital graphics and CAD drafting support."
-      name="description"
-    />
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link href="style.css" rel="stylesheet" />
-    <link
-      href="assets/favicon/apple-touch-icon.png"
-      rel="apple-touch-icon"
-      sizes="180x180"
-    />
-    <link
-      href="assets/favicon/favicon-32x32.png"
-      rel="icon"
-      sizes="32x32"
-      type="image/png"
-    />
-    <link
-      href="assets/favicon/favicon-16x16.png"
-      rel="icon"
-      sizes="16x16"
-      type="image/png"
-    />
-    <link href="assets/favicon/site.webmanifest" rel="manifest" />
-  </head>
-  <body>
-    <div class="cursor"></div>
-    <!-- NAVIGATION -->
-    <header class="nav">
-      <a class="logo" href="#top">XSAINT</a>
-      <nav class="nav-links">
-        <a href="#services">Services</a><a href="#work">Work</a>
-        <a href="#studio">Studio</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <button aria-label="Toggle theme" class="theme-toggle" type="button">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>XSaint Studios — Product Visualization &amp; Web Development in Uganda</title>
+<meta content="Independent creative studio in Gulu, Uganda. 3D product renders, business websites, digital graphics and CAD drafting support." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<link href="assets/favicon/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="assets/favicon/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="assets/favicon/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="assets/favicon/site.webmanifest" rel="manifest"/>
+</head>
+<body>
+<div class="cursor"></div>
+<!-- NAVIGATION -->
+<header class="nav">
+<a class="logo" href="#top">XSAINT</a>
+<nav class="nav-links">
+<a href="#services">Services</a><a href="#work">Work</a>
+<a href="#studio">Studio</a>
+<a href="#contact">Contact</a>
+</nav>
+<button aria-label="Toggle theme" class="theme-toggle" type="button">
         Light
       </button>
-      <button
-        aria-controls="mobile-menu"
-        aria-expanded="false"
-        aria-label="Open menu"
-        class="menu-toggle"
-      >
-        <span></span>
-        <span></span>
-      </button>
-    </header>
-    <!-- MOBILE NAVIGATION -->
-    <div class="mobile-menu" id="mobile-menu">
-      <a href="#services">Services</a><a href="#work">Work</a>
-      <a href="#studio">Studio</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <main>
-      <!-- HERO -->
-      <section class="hero" id="top">
-        <div class="hero-meta">
-          <span>3D / WEB / DIGITAL DESIGN</span><span>GULU / WORLDWIDE</span>
-        </div>
-        <div class="hero-title">
-          <h1>
-            Visuals<br />
-            <em>with presence.</em>
-          </h1>
-        </div>
-        <div class="hero-bottom">
-          <p>
-            Product imagery and websites for businesses that want to stand out.
-            Based in Gulu, Uganda. Available for remote projects.
-          </p>
-          <a class="scroll-link" href="#contact">
-            <span>Start a project</span>
-            <span class="arrow">↓</span>
-          </a>
-        </div>
-      </section>
-      <!-- WORK -->
-      <section class="work" id="work">
-        <div class="section-header reveal">
-          <div>
-            <span class="eyebrow">01 / SELECTED WORK</span>
-            <h2>What we make.</h2>
-          </div>
-        </div>
-        <!-- CATEGORY SELECTORS -->
-        <div class="category-bar reveal">
-          <button aria-pressed="true" class="filter active" data-filter="all">
-            <span class="filter-number">01</span>All</button
-          ><button aria-pressed="false" class="filter" data-filter="product">
-            <span class="filter-number">02</span>Product visualization</button
-          ><button aria-pressed="false" class="filter" data-filter="web">
-            <span class="filter-number">03</span>Web development
-          </button>
-        </div>
-        <!-- PORTFOLIO -->
-        <div class="portfolio">
-          <article
-            aria-label="View Lumea / Hair Care"
-            class="project reveal project-large"
-            data-category="product"
-            data-description="Blender product visualization featuring two pump bottles, bold red geometry and studio lighting."
-            data-image="assets/lumea1.webp"
-            data-title="Lumea / Hair Care"
-            role="button"
-            tabindex="0"
-          >
-            <div class="project-image">
-              <img
-                alt="Lumea / Hair Care"
-                loading="lazy"
-                src="assets/lumea1.webp"
-              />
-            </div>
-            <div class="project-info">
-              <div>
-                <h3>Lumea / Hair Care</h3>
-                <span>3D product visualization</span>
-              </div>
-              <span>View project ↗</span>
-            </div>
-          </article>
-          <article
-            aria-label="View Honey Crème"
-            class="project reveal"
-            data-category="product"
-            data-description="Cosmetic jar visualization exploring packaging, reflective materials and clean catalogue composition."
-            data-image="assets/honey-cream-4.webp"
-            data-title="Honey Crème"
-            role="button"
-            tabindex="0"
-          >
-            <div class="project-image">
-              <img
-                alt="Honey Crème"
-                loading="lazy"
-                src="assets/honey-cream-4.webp"
-              />
-            </div>
-            <div class="project-info">
-              <div>
-                <h3>Honey Crème</h3>
-                <span>3D product visualization</span>
-              </div>
-              <span>View project ↗</span>
-            </div>
-          </article>
-          <article
-            aria-label="View XSaint Calculator"
-            class="project reveal"
-            data-category="product"
-            data-description="A calculator concept showcasing industrial form, materials and front and rear views."
-            data-image="assets/calcR3.webp"
-            data-title="XSaint Calculator"
-            role="button"
-            tabindex="0"
-          >
-            <div class="project-image">
-              <img
-                alt="XSaint Calculator"
-                loading="lazy"
-                src="assets/calcR3.webp"
-              />
-            </div>
-            <div class="project-info">
-              <div>
-                <h3>XSaint Calculator</h3>
-                <span>Product concept visualization</span>
-              </div>
-              <span>View project ↗</span>
-            </div>
-          </article>
-          <article
-            aria-label="View Sky Bird"
-            class="project reveal"
-            data-category="web"
-            data-description="A hosted invite-only messaging MVP used by 10 colleagues. Features shown include sign-in, direct messaging, group conversations and invitation management. Conversation screenshots are redacted for privacy."
-            data-image="assets/chat-login.webp"
-            data-title="Sky Bird"
-            role="button"
-            tabindex="0"
-          >
-            <div class="project-image">
-              <img alt="Sky Bird" loading="lazy" src="assets/chat-login.webp" />
-            </div>
-            <div class="project-info">
-              <div>
-                <h3>Sky Bird</h3>
-                <span>Web application / MVP</span>
-              </div>
-              <span>View project ↗</span>
-            </div>
-          </article>
-        </div>
-      </section>
-      <!-- STUDIO -->
-      <section class="services" id="services">
-        <div class="section-header">
-          <div>
-            <span class="eyebrow">02 / SERVICES</span>
-            <h2>What we can do for you.</h2>
-          </div>
-        </div>
-        <div class="service-grid">
-          <article>
-            <span class="eyebrow">SERVICE</span>
-            <h3>Product visualization</h3>
-            <p>
-              Custom 3D imagery for cosmetics, packaging and product campaigns.
-            </p>
-            <strong>From UGX 80,000</strong><a href="#contact">Enquire ↗</a>
-          </article>
-          <article>
-            <span class="eyebrow">SERVICE</span>
-            <h3>Business websites</h3>
-            <p>
-              Mobile-friendly landing pages and catalogues with WhatsApp
-              enquiries.
-            </p>
-            <strong>From UGX 300,000</strong><a href="#contact">Enquire ↗</a>
-          </article>
-          <article>
-            <span class="eyebrow">SERVICE</span>
-            <h3>Digital graphics</h3>
-            <p>Promotional layouts and product graphics for social media.</p>
-            <strong>Request a quote</strong><a href="#contact">Enquire ↗</a>
-          </article>
-          <article>
-            <span class="eyebrow">SERVICE</span>
-            <h3>CAD drafting support</h3>
-            <p>
-              2D drawing, redrawing and CAD cleanup from supplied
-              specifications.
-            </p>
-            <strong>Request a quote</strong><a href="#contact">Enquire ↗</a>
-          </article>
-        </div>
-        <p class="service-note">
-          Indicative starting prices. Final quotes depend on scope; hosting and
-          domains are separate.
-        </p>
-      </section>
-      <section class="studio" id="studio">
-        <div class="studio-number reveal">03</div>
-        <div class="studio-content reveal">
-          <span class="eyebrow">THE STUDIO</span>
-          <h2>
-            We turn ideas<br />
-            into <em>experiences.</em>
-          </h2>
-          <div class="studio-description">
-            <p>
-              XSaint Studios is an independent creative and digital studio based
-              in Gulu, Uganda, working remotely with businesses and agencies.
-            </p>
-            <p>
-              From product renders to business websites, we focus on clear
-              communication, practical deliverables and thoughtful design.
-            </p>
-          </div>
-        </div>
-      </section>
-      <!-- CONTACT -->
-      <section class="contact" id="contact">
-        <div class="contact-top reveal">
-          <span class="eyebrow">04 / CONTACT</span>
-        </div>
-        <div class="contact-main reveal">
-          <h2>
-            Have something<br />
-            <em>worth seeing?</em>
-          </h2>
-          <a
-            class="email-link"
-            href="https://wa.me/256754690075"
-            rel="noreferrer noopener"
-            target="_blank"
-          >
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu" class="menu-toggle">
+<span></span>
+<span></span>
+</button>
+</header>
+<!-- MOBILE NAVIGATION -->
+<div class="mobile-menu" id="mobile-menu">
+<a href="#services">Services</a><a href="#work">Work</a>
+<a href="#studio">Studio</a>
+<a href="#contact">Contact</a>
+</div>
+<main>
+<!-- HERO -->
+<section class="hero" id="top">
+<div class="hero-meta"><span>3D / WEB / DIGITAL DESIGN</span><span>GULU / WORLDWIDE</span></div>
+<div class="hero-title">
+<h1>
+            Visuals<br/>
+<em>with presence.</em>
+</h1>
+</div>
+<div class="hero-bottom">
+<p>Product imagery and websites for businesses that want to stand out. Based in Gulu, Uganda. Available for remote projects.</p>
+<a class="scroll-link" href="#contact">
+<span>Start a project</span>
+<span class="arrow">↓</span>
+</a>
+</div>
+</section>
+<!-- WORK -->
+<section class="work" id="work">
+<div class="section-header reveal">
+<div>
+<span class="eyebrow">01 / SELECTED WORK</span>
+<h2>What we make.</h2>
+</div>
+</div>
+<!-- CATEGORY SELECTORS -->
+<div class="category-bar reveal"><button aria-pressed="true" class="filter active" data-filter="all"><span class="filter-number">01</span>All</button><button aria-pressed="false" class="filter" data-filter="product"><span class="filter-number">02</span>Product visualization</button><button aria-pressed="false" class="filter" data-filter="web"><span class="filter-number">03</span>Web development</button></div>
+<!-- PORTFOLIO -->
+<div class="portfolio"><article aria-label="View Lumea / Hair Care" class="project reveal project-large" data-category="product" data-description="Blender product visualization featuring two pump bottles, bold red geometry and studio lighting." data-image="assets/lumea1.webp" data-title="Lumea / Hair Care" role="button" tabindex="0"><div class="project-image"><img alt="Lumea / Hair Care" loading="lazy" src="assets/lumea1.webp"/></div><div class="project-info"><div><h3>Lumea / Hair Care</h3><span>3D product visualization</span></div><span>View project ↗</span></div></article><article aria-label="View Honey Crème" class="project reveal" data-category="product" data-description="Cosmetic jar visualization exploring packaging, reflective materials and clean catalogue composition." data-image="assets/honey-cream-4.webp" data-title="Honey Crème" role="button" tabindex="0"><div class="project-image"><img alt="Honey Crème" loading="lazy" src="assets/honey-cream-4.webp"/></div><div class="project-info"><div><h3>Honey Crème</h3><span>3D product visualization</span></div><span>View project ↗</span></div></article><article aria-label="View XSaint Calculator" class="project reveal" data-category="product" data-description="A calculator concept showcasing industrial form, materials and front and rear views." data-image="assets/calcR3.webp" data-title="XSaint Calculator" role="button" tabindex="0"><div class="project-image"><img alt="XSaint Calculator" loading="lazy" src="assets/calcR3.webp"/></div><div class="project-info"><div><h3>XSaint Calculator</h3><span>Product concept visualization</span></div><span>View project ↗</span></div></article><article aria-label="View Sky Bird" class="project reveal" data-category="web" data-description="A hosted invite-only messaging MVP used by 10 colleagues. Features shown include sign-in, direct messaging, group conversations and invitation management. Conversation screenshots are redacted for privacy." data-image="assets/chat-login.webp" data-title="Sky Bird" role="button" tabindex="0"><div class="project-image"><img alt="Sky Bird" loading="lazy" src="assets/chat-login.webp"/></div><div class="project-info"><div><h3>Sky Bird</h3><span>Web application / MVP</span></div><span>View project ↗</span></div></article></div>
+</section>
+<!-- STUDIO -->
+<section class="services" id="services"><div class="section-header"><div><span class="eyebrow">02 / SERVICES</span><h2>What we can do for you.</h2></div></div><div class="service-grid"><article><span class="eyebrow">SERVICE</span><h3>Product visualization</h3><p>Custom 3D imagery for cosmetics, packaging and product campaigns.</p><strong>From UGX 80,000</strong><a href="#contact">Enquire ↗</a></article><article><span class="eyebrow">SERVICE</span><h3>Business websites</h3><p>Mobile-friendly landing pages and catalogues with WhatsApp enquiries.</p><strong>From UGX 300,000</strong><a href="#contact">Enquire ↗</a></article><article><span class="eyebrow">SERVICE</span><h3>Digital graphics</h3><p>Promotional layouts and product graphics for social media.</p><strong>Request a quote</strong><a href="#contact">Enquire ↗</a></article><article><span class="eyebrow">SERVICE</span><h3>CAD drafting support</h3><p>2D drawing, redrawing and CAD cleanup from supplied specifications.</p><strong>Request a quote</strong><a href="#contact">Enquire ↗</a></article></div><p class="service-note">Indicative starting prices. Final quotes depend on scope; hosting and domains are separate.</p></section><section class="studio" id="studio">
+<div class="studio-number reveal">03</div>
+<div class="studio-content reveal">
+<span class="eyebrow">THE STUDIO</span>
+<h2>We turn ideas<br/> into <em>experiences.</em></h2>
+<div class="studio-description">
+<p>XSaint Studios is an independent creative and digital studio based in Gulu, Uganda, working remotely with businesses and agencies.</p>
+<p>From product renders to business websites, we focus on clear communication, practical deliverables and thoughtful design.</p>
+</div>
+</div>
+</section>
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="contact-top reveal">
+<span class="eyebrow">04 / CONTACT</span>
+</div>
+<div class="contact-main reveal">
+<h2>
+            Have something<br/>
+<em>worth seeing?</em>
+</h2>
+<a class="email-link" href="https://wa.me/256754690075" rel="noreferrer noopener" target="_blank">
             WhatsApp DM
             <span>↗</span>
-          </a>
-          <a
-            class="email-link"
-            href="https://www.instagram.com/ojrallan?igsh=MXJ4Mmk5cGtnazZtbw=="
-            rel="noreferrer noopener"
-            target="_blank"
-          >
+</a>
+<a class="email-link" href="https://www.instagram.com/ojrallan?igsh=MXJ4Mmk5cGtnazZtbw==" rel="noreferrer noopener" target="_blank">
             Instagram
             <span>↗</span>
-          </a>
-          <form class="enquiry" id="enquiry">
-            <label
-              >Your name or business<input
-                autocomplete="name"
-                name="name"
-                required="" /></label
-            ><label
-              >Service<select name="service">
-                <option>Product visualization</option>
-                <option>Business website</option>
-                <option>Digital graphics</option>
-                <option>CAD drafting</option>
-                <option>Other</option>
-              </select></label
-            ><label
-              >Project details<textarea
-                name="details"
-                placeholder="What do you need, and when?"
-                required=""
-                rows="4"
-              ></textarea></label
-            ><button type="submit">Continue on WhatsApp ↗</button>
-            <p>
-              Opens WhatsApp with your enquiry. Nothing is sent until you
-              confirm there.
-            </p>
-          </form>
-        </div>
-        <div class="contact-footer">
-          <span>© 2026 XSaint Studios</span>
-          <div>
-            <a
-              href="https://www.instagram.com/ojrallan?igsh=MXJ4Mmk5cGtnazZtbw=="
-              target="_blank"
-              >Instagram</a
-            >
-            <!-- <a href="#">Behance</a> -->
-          </div>
-          <span>Gulu / Uganda</span>
-        </div>
-      </section>
-    </main>
-    <!-- PROJECT MODAL -->
-    <div
-      aria-labelledby="project-title"
-      aria-modal="true"
-      class="modal"
-      role="dialog"
-    >
-      <button aria-label="Close project" class="modal-close">×</button>
-      <div class="modal-content">
-        <span class="modal-number">01</span>
-        <h2 class="modal-title" id="project-title">Project</h2>
-        <p class="modal-description"></p>
-        <div class="modal-image">
-          <img alt="Project preview" />
-          <div class="extra-images"></div>
-        </div>
-      </div>
-    </div>
-    <script src="script.js"></script>
-  </body>
+</a>
+<form class="enquiry" id="enquiry"><label>Your name or business<input autocomplete="name" name="name" required=""/></label><label>Service<select name="service"><option>Product visualization</option><option>Business website</option><option>Digital graphics</option><option>CAD drafting</option><option>Other</option></select></label><label>Project details<textarea name="details" placeholder="What do you need, and when?" required="" rows="4"></textarea></label><button type="submit">Continue on WhatsApp ↗</button><p>Opens WhatsApp with your enquiry. Nothing is sent until you confirm there.</p></form></div>
+<div class="contact-footer">
+<span>© 2026 XSaint Studios</span>
+<div>
+<a href="https://www.instagram.com/ojrallan?igsh=MXJ4Mmk5cGtnazZtbw==" target="_blank">Instagram</a>
+<!-- <a href="#">Behance</a> -->
+</div>
+<span>Gulu / Uganda</span>
+</div>
+</section>
+</main>
+<!-- PROJECT MODAL -->
+<div aria-labelledby="project-title" aria-modal="true" class="modal" role="dialog">
+<button aria-label="Close project" class="modal-close">×</button>
+<div class="modal-content">
+<span class="modal-number">01</span>
+<h2 class="modal-title" id="project-title">Project</h2>
+<p class="modal-description"></p>
+<div class="modal-image"><img alt="Project preview"/><div class="extra-images"></div></div>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
 </html>
+
